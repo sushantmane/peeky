@@ -43,7 +43,7 @@ classifiers = [
 # Exact, not `~=`: Peeky's Python behaviour is verified against debugpy 1.8.22 only, down to
 # the adapter's stderr lines it expects at exit (`PythonAdapter` in adapters.py). The README
 # recommends an environment of Peeky's own (pipx or uv), where the pin conflicts with nothing.
-dependencies = ["debugpy==1.8.22"]
+dependencies = ["debugpy==1.8.23"]
 
 [project.urls]
 Homepage = "https://github.com/sushantmane/peeky"
